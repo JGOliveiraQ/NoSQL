@@ -1,6 +1,6 @@
 <div align="center">
 
-# Banco de Dados — Tipos e Regras de Modelagem
+# Estudos SQL — Tipos e Regras de Modelagem
 
 **Anotações de estudo sobre tipos de dados e regras de integridade em SQL.**
 
@@ -14,7 +14,7 @@
 
 Este repositório reúne anotações de estudo sobre **tipos de dados** e **regras de modelagem** em bancos de dados relacionais. O conteúdo aborda como escolher tipos adequados e como aplicar integridade de entidade, unicidade e integridade referencial.
 
-> Apesar do nome do repositório (`NoSQL`), o material é sobre **SQL relacional**.
+> O repositório se chama `estudos-sql`; o material é sobre **SQL relacional**.
 
 ## Conteúdo
 
